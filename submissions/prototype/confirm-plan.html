@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confirm your plan | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 8: Confirm your plan
+  Story IDs: KAN-32, KAN-21
+  Key data shown: Full Plan B details (£195.00 x 12 monthly, first payment 5 January 2027, total to repay £2,340.00). Note: "Choosing a plan is not a payment. You'll pay through your usual payment methods."
+  Validation or business rule: Nothing is recorded until the customer presses "Confirm this plan". Plan status and payment status are kept separate: choosing a plan is not a payment.
+  Next step: "Confirm this plan" goes to screen 9 (confirmation).
+  Branch outcome: "Back" goes to screen 7. "Speak to someone" goes to screen 10. Footer demo link "Simulate 15 minutes of inactivity" goes to screen 11.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <a class="back-link" href="choose-plan.html">Back</a>
+    <div class="card">
+      <h1>Confirm your plan</h1>
+
+      <h2>Plan B</h2>
+      <dl class="details">
+        <div><dt>Per payment</dt><dd>£195.00</dd></div>
+        <div><dt>Payments</dt><dd>12 monthly</dd></div>
+        <div><dt>First payment</dt><dd>5 January 2027</dd></div>
+        <div><dt>Total to repay</dt><dd>£2,340.00</dd></div>
+      </dl>
+
+      <p class="note">Choosing a plan is not a payment. You'll pay through your usual payment methods.</p>
+
+      <form action="confirmation.html" method="get">
+        <div class="actions">
+          <button class="btn" type="submit">Confirm this plan</button>
+          <a href="speak-to-someone.html">Speak to someone</a>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer class="demo-footer">
+    <a href="session-ended.html">Simulate 15 minutes of inactivity</a>
+  </footer>
+</body>
+</html>

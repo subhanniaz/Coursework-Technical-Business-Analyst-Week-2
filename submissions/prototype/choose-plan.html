@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Choose a payment plan | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 7: Choose a payment plan
+  Story IDs: KAN-31, KAN-34
+  Key data shown: Three example standard plans (A: £390.00 x 6 monthly; B: £195.00 x 12 monthly; C: £130.00 x 18 monthly), each with first payment 5 January 2027 and total to repay £2,340.00. Labelled "Example plans. Final plan rules to be confirmed by finance."
+  Validation or business rule: Only standard payment plans are shown (no promise-to-pay in Phase 1). Plan details are examples until finance confirms the final rules. For the prototype, selecting any plan goes to screen 8 showing Plan B.
+  Next step: Selecting a plan goes to screen 8 (confirm your plan).
+  Branch outcome: "Back" goes to screen 6. "None of these work for me" goes to screen 10. Footer demo link "Simulate 15 minutes of inactivity" goes to screen 11.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <a class="back-link" href="next-action.html">Back</a>
+    <div class="card">
+      <h1>Choose a payment plan</h1>
+      <p class="note">Example plans. Final plan rules to be confirmed by finance.</p>
+
+      <div class="plans">
+        <section class="plan" aria-labelledby="plan-a">
+          <h2 id="plan-a">Plan A</h2>
+          <dl class="details">
+            <div><dt>Per payment</dt><dd>£390.00</dd></div>
+            <div><dt>Payments</dt><dd>6 monthly</dd></div>
+            <div><dt>First payment</dt><dd>5 January 2027</dd></div>
+            <div><dt>Total to repay</dt><dd>£2,340.00</dd></div>
+          </dl>
+          <a class="btn" href="confirm-plan.html" aria-label="Select Plan A">Select Plan A</a>
+        </section>
+
+        <section class="plan" aria-labelledby="plan-b">
+          <h2 id="plan-b">Plan B</h2>
+          <dl class="details">
+            <div><dt>Per payment</dt><dd>£195.00</dd></div>
+            <div><dt>Payments</dt><dd>12 monthly</dd></div>
+            <div><dt>First payment</dt><dd>5 January 2027</dd></div>
+            <div><dt>Total to repay</dt><dd>£2,340.00</dd></div>
+          </dl>
+          <a class="btn" href="confirm-plan.html" aria-label="Select Plan B">Select Plan B</a>
+        </section>
+
+        <section class="plan" aria-labelledby="plan-c">
+          <h2 id="plan-c">Plan C</h2>
+          <dl class="details">
+            <div><dt>Per payment</dt><dd>£130.00</dd></div>
+            <div><dt>Payments</dt><dd>18 monthly</dd></div>
+            <div><dt>First payment</dt><dd>5 January 2027</dd></div>
+            <div><dt>Total to repay</dt><dd>£2,340.00</dd></div>
+          </dl>
+          <a class="btn" href="confirm-plan.html" aria-label="Select Plan C">Select Plan C</a>
+        </section>
+      </div>
+
+      <div class="actions">
+        <a href="speak-to-someone.html">None of these work for me</a>
+      </div>
+    </div>
+  </main>
+  <footer class="demo-footer">
+    <a href="session-ended.html">Simulate 15 minutes of inactivity</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unable to verify | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 3: Unable to verify (exception)
+  Story IDs: KAN-24, KAN-22, KAN-23
+  Key data shown: Message that identity couldn't be confirmed; phone route. No account details.
+  Validation or business rule: Never say which detail was wrong. Failed attempt is recorded with a timestamp and a summary is attached to the case. No rep task or call is created.
+  Next step: "Try again" returns to screen 2 (sign-in).
+  Branch outcome: After a limited number of failed attempts, phone route only. The customer stays on the phone route.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>We couldn't confirm your identity</h1>
+      <p>We couldn't confirm your identity, so you can't continue online.</p>
+      <div class="phone-route">
+        <p>Call us on 0800 000 0000, Monday to Friday, 8am to 8pm.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-secondary" href="sign-in.html">Try again</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

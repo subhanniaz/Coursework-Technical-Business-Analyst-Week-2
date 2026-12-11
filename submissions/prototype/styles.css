@@ -1,0 +1,176 @@
+/* Smart-Recovery portal prototype: shared stylesheet. Minimal on purpose. */
+
+:root {
+  --navy: #1b2a49;
+  --blue: #0b5fa5;
+  --blue-dark: #084a82;
+  --bg: #f4f6f9;
+  --border: #d9dee7;
+  --text: #1f2633;
+  --muted: #5a6475;
+  --callout-bg: #eaf2fb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.site-header {
+  background: var(--navy);
+  color: #fff;
+  padding: 1rem 1.5rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+main {
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.75rem;
+  box-shadow: 0 1px 2px rgba(27, 42, 73, 0.06);
+}
+
+h1 { margin: 0 0 0.75rem; font-size: 1.6rem; line-height: 1.25; color: var(--navy); }
+h2 { margin: 1.5rem 0 0.5rem; font-size: 1.15rem; color: var(--navy); }
+p { margin: 0 0 1rem; }
+
+a { color: var(--blue); }
+a:hover { color: var(--blue-dark); }
+
+a:focus-visible, button:focus-visible, input:focus-visible {
+  outline: 3px solid #f2b705;
+  outline-offset: 2px;
+}
+
+/* Buttons: real <button> or <a class="btn"> */
+.btn {
+  display: inline-block;
+  background: var(--blue);
+  color: #fff;
+  border: 2px solid var(--blue);
+  border-radius: 6px;
+  padding: 0.65rem 1.4rem;
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover { background: var(--blue-dark); border-color: var(--blue-dark); color: #fff; }
+
+.btn-secondary { background: #fff; color: var(--blue); }
+.btn-secondary:hover { background: var(--callout-bg); color: var(--blue-dark); }
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-top: 1.5rem; }
+
+.back-link { display: inline-block; margin-bottom: 1rem; }
+
+/* Phone route callout */
+.phone-route {
+  background: var(--callout-bg);
+  border-left: 4px solid var(--blue);
+  border-radius: 4px;
+  padding: 0.85rem 1rem;
+  margin: 1.25rem 0;
+}
+.phone-route p { margin: 0; }
+
+.note { color: var(--muted); font-size: 0.95rem; }
+
+/* Forms */
+label { display: block; font-weight: 600; margin-bottom: 0.25rem; }
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 0.6rem 0.7rem;
+  font: inherit;
+  border: 1px solid #8a93a3;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* Summary lists (screens 5, 8, 9) */
+.details { margin: 1rem 0; }
+.details div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+.details dt { color: var(--muted); }
+.details dd { margin: 0; font-weight: 600; text-align: right; }
+.amount-large { font-size: 1.4rem; }
+
+/* Choice cards (screen 6) and plan cards (screen 7) */
+.choices, .plans { display: grid; gap: 1rem; margin-top: 1.25rem; }
+.choice, .plan {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1.1rem;
+}
+.choice p { margin-bottom: 0.75rem; }
+.plan h2 { margin-top: 0; }
+.plan .details { margin: 0.5rem 0 1rem; }
+.plan .details div { padding: 0.35rem 0; }
+
+/* Demo aids: clearly not part of the real design */
+.demo-box {
+  margin-top: 1.5rem;
+  padding: 1rem;
+  border: 2px dashed #8a93a3;
+  border-radius: 6px;
+  background: #fafafa;
+  font-size: 0.9rem;
+}
+.demo-box h2 { margin: 0 0 0.5rem; font-size: 1rem; }
+.demo-box table { border-collapse: collapse; width: 100%; }
+.demo-box th, .demo-box td { text-align: left; padding: 0.3rem 0.5rem 0.3rem 0; }
+
+.demo-footer {
+  max-width: 40rem;
+  margin: 1.5rem auto 2rem;
+  padding: 0 1rem;
+  font-size: 0.8rem;
+  text-align: center;
+}
+.demo-footer a { color: var(--muted); }
+
+/* Interaction history (screen 5) */
+h3 { margin: 0 0 0.25rem; font-size: 1rem; color: var(--navy); }
+.history { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: 0.75rem; }
+.history-entry { border: 1px solid var(--border); border-radius: 8px; padding: 0.85rem 1rem; }
+.history-entry .details { margin: 0; }
+.history-entry .details div { padding: 0.35rem 0; }
+.history-entry .details div:last-child { border-bottom: 0; }
+.history-entry .details dd { font-weight: 400; max-width: 65%; }
+
+/* Representative screens (12 and 13) */
+main.wide { max-width: 64rem; }
+.error-message {
+  background: #fdecea;
+  color: #8c1d18;
+  border-left: 4px solid #b3261e;
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin: 0 0 1rem;
+}
+.table-wrap { overflow-x: auto; margin: 1rem 0; }
+.cases { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.cases th, .cases td { text-align: left; vertical-align: top; padding: 0.7rem 0.75rem; border-bottom: 1px solid var(--border); }
+.cases th { color: var(--muted); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.cases .sub { color: var(--muted); font-size: 0.85rem; }
+.badge { display: inline-block; background: var(--callout-bg); color: var(--navy); border-radius: 999px; padding: 0.1rem 0.6rem; font-weight: 600; font-size: 0.85rem; }
+.badge-handoff { background: #fff4d6; color: #5c4300; }

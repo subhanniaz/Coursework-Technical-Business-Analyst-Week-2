@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart-Recovery | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 1: Landing page
+  Story IDs: KAN-15, KAN-23
+  Key data shown: What the portal is for (see what you owe, set up a payment plan); statement that identity is confirmed before any account details are shown; phone route. No account details.
+  Validation or business rule: No account details are shown before identity is confirmed. Anyone who can't or doesn't want to use the portal is shown the phone route.
+  Next step: "Continue" goes to screen 2 (sign-in).
+  Branch outcome: Customers who don't want to use the portal use the phone route shown on this screen.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>Manage your account with Smart-Recovery</h1>
+      <p>Use this service to see what you owe and set up a payment plan.</p>
+      <p>We'll confirm who you are before we show you any account details.</p>
+      <div class="actions">
+        <a class="btn" href="sign-in.html">Continue</a>
+      </div>
+      <div class="phone-route">
+        <p><strong>Prefer not to use the portal?</strong> Call us on 0800 000 0000, Monday to Friday, 8am to 8pm.</p>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

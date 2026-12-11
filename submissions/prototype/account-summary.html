@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your account | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 5: Account summary
+  Story IDs: KAN-29, KAN-30, KAN-14, KAN-21
+  Key data shown: Alex Morgan. Total balance £2,340.00; overdue amount £420.00; "Figures as of 10 December 2026, 09:14". Full interaction history, newest first (7 entries). Each entry shows date and time, channel (phone, online or letter), handled by (team member or "Customer, online"), outcome, and promise to pay or "Not recorded". The most recent entry is 18 November 2026, by phone: "We discussed your balance and you asked about your options." One earlier phone entry (29 October 2026) shows a promise to pay recorded by a representative: £390.00 on 5 January 2027, no online action.
+  Validation or business rule: First screen that may show account details, and only after verification and the eligibility check, so the history is only ever shown for the verified, eligible customer (alex.morgan). sam.patel and jo.reid never reach this screen. Amounts are always shown in pounds and pence. History is read from the existing record and all entries are dated before 10 December 2026. Promise to pay is a recorded outcome only: it is recorded by a representative from a phone call on rep-dashboard.html (screen 13) and appears here. It is not created in the portal, so there is no button, form or screen for it (out of Phase 1). A promise to pay is kept separate from the plan and payment statuses.
+  Next step: "Continue" goes to screen 6 (choose next action).
+  Branch outcome: Footer demo link "Simulate 15 minutes of inactivity" goes to screen 11 (session ended).
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>Your account, Alex Morgan</h1>
+
+      <dl class="details">
+        <div>
+          <dt>Total balance</dt>
+          <dd class="amount-large">£2,340.00</dd>
+        </div>
+        <div>
+          <dt>Overdue amount</dt>
+          <dd class="amount-large">£420.00</dd>
+        </div>
+      </dl>
+      <p class="note">Figures as of 10 December 2026, 09:14</p>
+
+      <h2 id="history-heading">Interaction history</h2>
+      <p class="note">Newest first. A promise to pay is a note of what you told us by phone. It is not a payment plan and not a payment.</p>
+
+      <ol class="history" aria-labelledby="history-heading">
+        <li class="history-entry">
+          <h3>18 November 2026, 14:20</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Phone</dd></div>
+            <div><dt>Handled by</dt><dd>Chris Ellis</dd></div>
+            <div><dt>Outcome</dt><dd>We discussed your balance and you asked about your options.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Not recorded</dd></div>
+          </dl>
+        </li>
+        <li class="history-entry">
+          <h3>5 November 2026, 10:42</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Online</dd></div>
+            <div><dt>Handled by</dt><dd>Customer, online</dd></div>
+            <div><dt>Outcome</dt><dd>You viewed your balance in online banking.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Not recorded</dd></div>
+          </dl>
+        </li>
+        <li class="history-entry">
+          <h3>29 October 2026, 11:05</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Phone</dd></div>
+            <div><dt>Handled by</dt><dd>Chris Ellis</dd></div>
+            <div><dt>Outcome</dt><dd>You told us you could pay in January.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Promise to pay recorded by representative: £390.00 on 5 January 2027, recorded from phone call, no online action.</dd></div>
+          </dl>
+        </li>
+        <li class="history-entry">
+          <h3>15 October 2026, 09:00</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Letter</dd></div>
+            <div><dt>Handled by</dt><dd>Amira Hassan</dd></div>
+            <div><dt>Outcome</dt><dd>Reminder letter sent about the overdue amount.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Not recorded</dd></div>
+          </dl>
+        </li>
+        <li class="history-entry">
+          <h3>2 October 2026, 16:10</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Phone</dd></div>
+            <div><dt>Handled by</dt><dd>Amira Hassan</dd></div>
+            <div><dt>Outcome</dt><dd>We couldn't reach you. We left a message asking you to call us back.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Not recorded</dd></div>
+          </dl>
+        </li>
+        <li class="history-entry">
+          <h3>18 September 2026, 09:00</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Letter</dd></div>
+            <div><dt>Handled by</dt><dd>Amira Hassan</dd></div>
+            <div><dt>Outcome</dt><dd>First overdue notice sent.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Not recorded</dd></div>
+          </dl>
+        </li>
+        <li class="history-entry">
+          <h3>4 September 2026, 13:15</h3>
+          <dl class="details">
+            <div><dt>Channel</dt><dd>Online</dd></div>
+            <div><dt>Handled by</dt><dd>Customer, online</dd></div>
+            <div><dt>Outcome</dt><dd>You sent us a secure message asking about your payment date.</dd></div>
+            <div><dt>Promise to pay</dt><dd>Not recorded</dd></div>
+          </dl>
+        </li>
+      </ol>
+
+      <div class="actions">
+        <a class="btn" href="next-action.html">Continue</a>
+      </div>
+    </div>
+  </main>
+  <footer class="demo-footer">
+    <a href="session-ended.html">Simulate 15 minutes of inactivity</a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My cases | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 13: Representative dashboard (My cases)
+  Story IDs: KAN-26, KAN-21, KAN-30
+  Key data shown: One list headed "My cases" with the three cases that rep.ellis is entitled to view. Each row shows case reference, customer name, status, last action, days open and promise to pay status. Status shows the plan status and payment status separately. Promise to pay shows "Captured by rep on call, [date], £[amount] by [date]" or "Not captured". One case is marked "Handed off". Line under the table: promise to pay is recorded manually by the rep from a phone call and is not created in the portal. No balances or other full account details.
+  Validation or business rule: A rep only sees their own cases, and there is no way to open a case that belongs to another rep. Only the fields a rep needs are shown, not full account details. Plan status and payment status are separate. Promise to pay is recorded manually by the rep from a phone call and not created in the portal (out of Phase 1). Once recorded here it appears in the customer's interaction history on screen 5 (case CASE-4101 matches the 29 October 2026 entry for Alex Morgan).
+  Next step: When rep-handoff.html (screen 11b, optional) is built, the handed-off case (CASE-4103) opens it. It has not been built yet, so the case reference is not a link.
+  Branch outcome: No other links or buttons on this screen. Reached from screen 12 after a successful rep sign in.
+-->
+  <header class="site-header">Legacy Trust | Representative portal</header>
+  <main class="wide">
+    <div class="card">
+      <h1 id="cases-heading">My cases</h1>
+      <p class="note">Signed in as rep.ellis. You can only see your own cases.</p>
+
+      <div class="table-wrap">
+        <table class="cases" aria-labelledby="cases-heading">
+          <thead>
+            <tr>
+              <th scope="col">Case reference</th>
+              <th scope="col">Customer</th>
+              <th scope="col">Status</th>
+              <th scope="col">Last action</th>
+              <th scope="col">Days open</th>
+              <th scope="col">Promise to pay</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">CASE-4101</th>
+              <td>Alex Morgan</td>
+              <td>
+                <span class="badge">Open</span><br>
+                <span class="sub">Plan: Not chosen</span><br>
+                <span class="sub">Payment: Not started</span>
+              </td>
+              <td>Phone call, 18 November 2026</td>
+              <td>42</td>
+              <td>Captured by rep on call, 29 October 2026, £390.00 by 5 January 2027</td>
+            </tr>
+            <tr>
+              <th scope="row">CASE-4102</th>
+              <td>Dana Whitfield</td>
+              <td>
+                <span class="badge">Open</span><br>
+                <span class="sub">Plan: Confirmed</span><br>
+                <span class="sub">Payment: Not yet due</span>
+              </td>
+              <td>Plan confirmed online, 9 December 2026</td>
+              <td>30</td>
+              <td>Not captured</td>
+            </tr>
+            <tr>
+              <th scope="row">CASE-4103</th>
+              <td>Marcus Bell</td>
+              <td>
+                <span class="badge badge-handoff">Handed off</span><br>
+                <span class="sub">Plan: Not chosen</span><br>
+                <span class="sub">Payment: Not started</span>
+              </td>
+              <td>Asked to speak to someone, 10 December 2026</td>
+              <td>2</td>
+              <td>Not captured</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="note">Promise to pay is recorded manually by the rep from a phone call. It is not created in the portal.</p>
+    </div>
+  </main>
+</body>
+</html>

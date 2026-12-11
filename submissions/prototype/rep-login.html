@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Representative sign in | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 12: Representative sign in
+  Story IDs: KAN-26, KAN-21
+  Key data shown: Rep ID and Password fields, "Sign in" button. One generic error message after a failed attempt. No case or customer details.
+  Validation or business rule: Form validation: Rep ID and Password are both required, and the form can't be submitted while either is empty. Business rules: fake login checks one hard-coded test rep (rep.ellis / demo) in a few lines of JavaScript, with no real authentication and nothing stored. A wrong Rep ID or password shows the same generic message, and never says which detail was wrong. This is the same pattern as the customer fake login on screen 2.
+  Next step: rep.ellis with password demo goes to screen 13 (rep-dashboard.html).
+  Branch outcome: Any other details stay on this screen and show the generic message "We couldn't sign you in. Check your details and try again."
+-->
+  <header class="site-header">Legacy Trust | Representative portal</header>
+  <main>
+    <div class="card">
+      <h1>Representative sign in</h1>
+
+      <p id="sign-in-error" class="error-message" role="alert" hidden>We couldn't sign you in. Check your details and try again.</p>
+
+      <form id="rep-sign-in-form">
+        <label for="rep-id">Rep ID</label>
+        <input type="text" id="rep-id" name="rep-id" autocomplete="off" required>
+
+        <label for="rep-password">Password</label>
+        <input type="password" id="rep-password" name="rep-password" autocomplete="off" required>
+
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+    </div>
+  </main>
+
+  <script>
+    // Fake rep login: one hard-coded test rep, nothing stored.
+    var rep = { id: "rep.ellis", password: "demo" };
+    document.getElementById("rep-sign-in-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var id = document.getElementById("rep-id").value.trim();
+      var pw = document.getElementById("rep-password").value;
+      if (id === rep.id && pw === rep.password) {
+        window.location.href = "rep-dashboard.html";
+      } else {
+        document.getElementById("sign-in-error").hidden = false;
+      }
+    });
+  </script>
+</body>
+</html>

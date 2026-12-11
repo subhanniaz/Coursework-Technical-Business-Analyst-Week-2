@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Confirm your identity | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 2: Identity verification (fake login)
+  Story IDs: KAN-16, KAN-17
+  Key data shown: User ID and Password fields, "Sign in" button, note about using usual online banking details. Demo-only box listing the three test users. No account details.
+  Validation or business rule: Form validation: User ID and Password are both required, and the form can't be submitted while either is empty. Details that don't match a test user go to screen 3 (unable to verify). Business rules: fake login checks hard-coded test users in a few lines of JavaScript, with no real authentication and nothing stored. Never say which login detail was wrong. Eligibility is checked after verification and before any account details are shown, and the customer never sees why they were found not eligible.
+  Next step: Test user 1 (alex.morgan / demo) is verified and eligible, so goes to screen 5 (account summary).
+  Branch outcome: Test user 2 (sam.patel / demo) is verified but not eligible, so goes to screen 4. Test user 3 (jo.reid / demo) or any other details go to screen 3.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>Confirm your identity</h1>
+      <p class="note">You'll sign in with your usual Legacy Trust online banking details.</p>
+
+      <form id="sign-in-form">
+        <label for="user-id">User ID</label>
+        <input type="text" id="user-id" name="user-id" autocomplete="off" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="off" required>
+
+        <button class="btn" type="submit">Sign in</button>
+      </form>
+
+      <div class="demo-box">
+        <h2>Test users for this demo</h2>
+        <table>
+          <thead>
+            <tr><th>User ID</th><th>Password</th><th>Outcome</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>alex.morgan</td><td>demo</td><td>Verified and eligible</td></tr>
+            <tr><td>sam.patel</td><td>demo</td><td>Verified, not eligible</td></tr>
+            <tr><td>jo.reid</td><td>demo</td><td>Fails verification</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    // Fake login: hard-coded test users, nothing stored.
+    var routes = {
+      "alex.morgan": "account-summary.html",
+      "sam.patel": "not-eligible.html",
+      "jo.reid": "unable-to-verify.html"
+    };
+    document.getElementById("sign-in-form").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var id = document.getElementById("user-id").value.trim();
+      var pw = document.getElementById("password").value;
+      var ok = Object.prototype.hasOwnProperty.call(routes, id) && pw === "demo";
+      window.location.href = ok ? routes[id] : "unable-to-verify.html";
+    });
+  </script>
+</body>
+</html>

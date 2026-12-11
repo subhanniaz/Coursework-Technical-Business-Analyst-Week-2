@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Session ended | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 11: Session ended (exception)
+  Story IDs: KAN-18, KAN-35
+  Key data shown: Message that the customer was signed out after 15 minutes without activity. No account details.
+  Validation or business rule: The session ends after 15 minutes of inactivity to keep account details safe. The abandoned session is recorded. No account details are shown.
+  Next step: "Sign in again" goes to screen 2 (sign-in).
+  Branch outcome: None. Reached from screens 5 to 8 via the footer demo link "Simulate 15 minutes of inactivity".
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>You've been signed out</h1>
+      <p>For your security, we've signed you out after 15 minutes without activity.</p>
+      <div class="actions">
+        <a class="btn" href="sign-in.html">Sign in again</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

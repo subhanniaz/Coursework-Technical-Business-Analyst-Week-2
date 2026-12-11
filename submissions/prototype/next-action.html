@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What would you like to do? | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 6: Choose next action
+  Story IDs: KAN-30, KAN-34
+  Key data shown: Exactly two options: "Choose a payment plan" and "Speak to someone". Note that no reason is needed to speak to someone.
+  Validation or business rule: Only two options are offered. Speaking to someone needs no reason.
+  Next step: "Choose a payment plan" goes to screen 7 (choose a payment plan).
+  Branch outcome: "Speak to someone" goes to screen 10 (a person will contact you). Footer demo link "Simulate 15 minutes of inactivity" goes to screen 11.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>What would you like to do next?</h1>
+
+      <div class="choices">
+        <div class="choice">
+          <p>Look at the payment plans available to you and choose one.</p>
+          <a class="btn" href="choose-plan.html">Choose a payment plan</a>
+        </div>
+        <div class="choice">
+          <p>One of our team can call you. You don't need to give a reason.</p>
+          <a class="btn btn-secondary" href="speak-to-someone.html">Speak to someone</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="demo-footer">
+    <a href="session-ended.html">Simulate 15 minutes of inactivity</a>
+  </footer>
+</body>
+</html>

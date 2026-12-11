@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan confirmed | Legacy Trust</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  Screen 9: Confirmation and next steps
+  Story IDs: KAN-33, KAN-13
+  Key data shown: Reference SR-10293; "Recorded 10 December 2026, 09:21"; Plan B details; first payment of £195.00 due 5 January 2027 by direct debit, bank transfer or phone; confirmation sent to a••••@example.com.
+  Validation or business rule: The plan is recorded only after the customer confirmed it, and the action is recorded in the case record. No payment is taken in the portal. The confirmation email does not include the account number or the full balance.
+  Next step: "Finish" goes to screen 1 (landing page). End of the main path.
+  Branch outcome: None. This screen has no other choices.
+-->
+  <header class="site-header">Legacy Trust</header>
+  <main>
+    <div class="card">
+      <h1>Your plan is confirmed</h1>
+      <p>Reference: <strong>SR-10293</strong><br>
+         <span class="note">Recorded 10 December 2026, 09:21</span></p>
+
+      <h2>Plan B</h2>
+      <dl class="details">
+        <div><dt>Per payment</dt><dd>£195.00</dd></div>
+        <div><dt>Payments</dt><dd>12 monthly</dd></div>
+        <div><dt>First payment</dt><dd>5 January 2027</dd></div>
+        <div><dt>Total to repay</dt><dd>£2,340.00</dd></div>
+      </dl>
+
+      <h2>What happens next</h2>
+      <p>Your first payment of £195.00 is due on 5 January 2027. You can pay by direct debit, bank transfer or phone.</p>
+      <p>We've sent a confirmation to a••••@example.com. The email does not include your account number or your full balance.</p>
+
+      <div class="actions">
+        <a class="btn" href="index.html">Finish</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
