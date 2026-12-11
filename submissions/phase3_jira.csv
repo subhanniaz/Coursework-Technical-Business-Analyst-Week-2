@@ -1,6 +1,6 @@
 Summary,Issue key,Issue id,Issue Type,Status,Project key,Project name,Project type,Project lead,Project lead id,Project description,Priority,Resolution,Assignee,Assignee Id,Reporter,Reporter Id,Creator,Creator Id,Created,Updated,Last Viewed,Resolved,Due date,Votes,Description,Environment,Watchers,Watchers Id,Original estimate,Remaining Estimate,Time Spent,Work Ratio,Σ Original Estimate,Σ Remaining Estimate,Σ Time Spent,Security Level,Custom field (Development),Custom field (Issue colour),Custom field (Rank),Custom field (Start date),Custom field (Team),Parent,Parent key,Parent summary,Status category,Status category changed
 Subtask 2.1,KAN-3,10012,Subtask,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 12:41 PM,09/Dec/26 12:41 PM,,,,0,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,,,,,{},,0|i0002k:,,,,,,To Do,09/Dec/26 12:41 PM
-Access and verification,KAN-4,10013,Epic,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 2:18 PM,09/Dec/26 2:18 PM,09/Dec/26 7:31 PM,,,0,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,0,0,0,,{},dark_yellow,0|i0002w:,,,,,,To Do,09/Dec/26 2:18 PM
+Access and verification,KAN-4,10013,Epic,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 2:18 PM,09/Dec/26 2:18 PM,11/Dec/26 10:52 AM,,,0,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,0,0,0,,{},dark_yellow,0|i0002w:,,,,,,To Do,09/Dec/26 2:18 PM
 Account visibility,KAN-5,10014,Epic,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 2:18 PM,09/Dec/26 2:18 PM,,,,0,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,0,0,0,,{},dark_yellow,0|i00030:,,,,,,To Do,09/Dec/26 2:18 PM
 Promise-to-pay / Payment-plan journey,KAN-6,10015,Epic,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 2:18 PM,09/Dec/26 2:18 PM,,,,0,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,0,0,0,,{},dark_yellow,0|i0003b:,,,,,,To Do,09/Dec/26 2:18 PM
 Routing and exception handling,KAN-7,10016,Epic,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 2:19 PM,09/Dec/26 7:06 PM,09/Dec/26 7:06 PM,,,0,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,0,0,0,,{},orange,0|i0003e:,,,,,,To Do,09/Dec/26 2:19 PM
@@ -73,7 +73,7 @@ P2: Main defence against rep bypass: cases return with context.
 
 Notes and assumptions
 Traces to: ""Create hand-off summary"" and ""Log hand-off in case record"" (C5 and C3, PP6 and PP3), and to the ""attach summary"" step on the failed-verification and ineligible exits.",,,,0,0,0,,0,0,0,,{},,0|i00052:,,,10016,KAN-7,Routing and exception handling,To Do,
-Route a failed verification to the phone route,KAN-24,10024,Story,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,High,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 6:49 PM,10/Dec/26 12:27 PM,10/Dec/26 12:27 PM,,,0,"User story
+Route a failed verification to the phone route,KAN-24,10024,Story,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,High,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 6:49 PM,10/Dec/26 12:27 PM,11/Dec/26 10:52 AM,,,0,"User story
 As a customer who cannot be verified, I want to be told clearly what to do next, so that I am not stuck and no account details are shown to the wrong person.
 
 Business value
@@ -405,7 +405,7 @@ P3: Carries the plan-selection uplift. Needs finance's plan rules.
 
 Notes and assumptions
 The standard plan rules (balance bands and terms) are assumed to come from finance and are not yet confirmed. Traces to: ""Select a standard payment plan"" (C2, PP4).",,,,0,0,0,,0,0,0,,{},,0|i0008m:,,,10015,KAN-6,Promise-to-pay / Payment-plan journey,To Do,
-Let me ask to speak to someone,KAN-34,10040,Story,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 6:49 PM,09/Dec/26 7:13 PM,09/Dec/26 7:13 PM,,,0,"User story
+Let me ask to speak to someone,KAN-34,10040,Story,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,Medium,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,09/Dec/26 6:49 PM,09/Dec/26 7:13 PM,11/Dec/26 11:14 AM,,,0,"User story
 As a customer, I want to ask to speak to a person at any point where options are shown, so that I can get help when the portal does not fit my situation.
 
 Business value
@@ -607,3 +607,22 @@ P4: Design in from P3 and sign off before go-live. Standard still to confirm.
 
 Notes and assumptions
 WCAG 2.2 AA is the proposed standard. To be confirmed.",,,,0,0,0,,0,0,0,,{},,0|i000ba:,,,10019,KAN-10,Non-functional needs and customer messaging,To Do,
+Rep signs in and sees the cases they are entitled to view,KAN-41,10050,Story,To Do,KAN,Legacy-Trust,software,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,High,,,,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,11/Dec/26 11:13 AM,11/Dec/26 11:13 AM,11/Dec/26 11:13 AM,,,0,"*User story:* As a representative, I want to sign in and see the cases I am entitled to view, so that I can pick up handed-off cases without asking colleagues.
+
+*Business value:* Reps can find the cases waiting for them without asking colleagues (PP6).
+
+*Acceptance criteria:*
+
+* A rep signs in with their own staff login. The login route is confirmed in KAN-12.
+* A failed sign-in shows one generic message and does not say which detail was wrong.
+* The rep sees a list of the cases they are entitled to view. Each row shows the case reference, status, days open and promise to pay status.
+* Cases the rep is not entitled to view do not appear in the list and cannot be opened.
+* Promise to pay status reads either ""Captured by rep on call, [date], [amount] by [date]"" or ""Not captured"". It states that a representative recorded it and that the portal did not create it.
+* Opening one of the rep's cases shows the hand-off summary (KAN-26) and the full history (as in KAN-30).
+* A handed-off case is marked as handed off in the list.
+
+*Dependencies:* KAN-19, KAN-21, KAN-22, KAN-26
+
+*Priority note:* P2: Reps need this list to pick up handed-off cases.
+
+*Notes and assumptions:* This turns the optional rep view in the prototype into a Phase 1 story. It adds a story (29 to 30), so update the story count on slide 8 of the Canva deck and the Phase 1 scope file. Traces to: ""Review hand-off summary"" (C5, PP6).",,Subhan Choudhury,712020:81979c1b-7627-413f-8308-3887c64d0773,,,,,,,,,{},,0|i000bb:,,,10016,KAN-7,Routing and exception handling,To Do,11/Dec/26 11:13 AM
